@@ -1,0 +1,26 @@
+User-agent: *
+Disallow:/static/eightka/js/lxfs.js
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sitemap:https://www.tjbaode.com/sitemap.xml
